@@ -12,7 +12,7 @@ There are not a lot of restrictions in place when creating a disk of music for P
 
 You can use any of the four available channels for your game channel. This game channel will be used for the full duration of your track. All other channels will be audible but not rendered as game elements.
 
-Tips:
+### Tips:
 It is possible to create breaks in the gameplay by including empty sheets in your game channel while other channels continue to play music. This can be useful to allow the player a short period where they can recompose themselves ready for the next section.
 
 When creating very fast songs, it is best to split a single channel across two channels. This allows you to keep one channel as the "playing" channel which will contain all the notes the game will generate, and the second channel can be used to store all the additional notes that you still want to hear but not necessarily play.
