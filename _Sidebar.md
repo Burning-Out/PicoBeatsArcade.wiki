@@ -4,6 +4,6 @@
 #### Graphics (todo)
 
 #### <i>Reference</i>
-[Difficulty Mappings](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Difficulty-Mappings)
+[DifficultyMappings](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Difficulty-Mappings)
 
 #### Examples (todo)
