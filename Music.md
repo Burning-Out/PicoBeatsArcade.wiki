@@ -1,5 +1,3 @@
-# Music
-
 ## Defining the Tracklist
 
 Music in Pico Beats Arcade is loaded from other carts at runtime. Within the script of the Pico Beats Arcade cart you can define the disks and tracklist by editing the following snippet of code.
