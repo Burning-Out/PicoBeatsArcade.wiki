@@ -6,6 +6,15 @@ Music in Pico Beats Arcade is loaded from other carts at runtime. Within the scr
 
 ToDo
 
+**id:** This is a number value used to order the disks in memory. This should be sequential.
+**name:** This is a custom name for your disk that will be displayed in the game.
+**selected:** This boolean value is used to determine which disk is selected. By default this is recommended as the disk with Id 1.
+**tracks:** This is an array of tracks within your cart containing the following propeties:
+* **title:** This is a custom title for your track that will be displayed in the game track list.
+* **mstart:** This is the number at which your track starts in the music editor of your cart.
+* **mend:** This is the number at which your track ends in the music editor of your cart.
+* **chnl:** This is the channel number (1, 2, 3, or 4) for the channel that will be used to generate the gameplay notes.
+
 ## Creating a Disk
 
 There are not a lot of restrictions in place when creating a disk of music for Pico Beats Arcade. The main thing to keep in mind is it has to be playable in realtime. Every note in the chosen "game" channel that is not muted will be displayed on the screen as a game element.
@@ -18,3 +27,4 @@ You can use any of the four available channels for your game channel. This game 
 * When creating very fast songs, it is best to split a single channel across two channels. This allows you to keep one channel as the "playing" channel which will contain all the notes the game will generate, and the second channel can be used to store all the additional notes that you still want to hear but not necessarily play.
 
 * Higher difficulties in Pico Beats Acade introduce additional buttons to the game. These are mapped to certain notes on the scale for each difficulty. Add a full range of notes in your play channel to make the gameplay more exciting. A full list of difficulty mappings can be found here <--Create this link
+***
