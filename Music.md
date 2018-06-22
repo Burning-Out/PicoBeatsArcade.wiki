@@ -6,10 +6,10 @@ Music in Pico Beats Arcade is loaded from other carts at runtime. Within the scr
 
 ToDo
 
-**id:** This is a number value used to order the disks in memory. This should be sequential.
-**name:** This is a custom name for your disk that will be displayed in the game.
-**selected:** This boolean value is used to determine which disk is selected. By default this is recommended as the disk with Id 1.
-**tracks:** This is an array of tracks within your cart containing the following propeties:
+**id:** This is a number value used to order the disks in memory. This should be sequential.  
+**name:** This is a custom name for your disk that will be displayed in the game.  
+**selected:** This boolean value is used to determine which disk is selected. By default this is recommended as the disk with Id 1.  
+**tracks:** This is an array of tracks within your cart containing the following propeties:  
 * **title:** This is a custom title for your track that will be displayed in the game track list.
 * **mstart:** This is the number at which your track starts in the music editor of your cart.
 * **mend:** This is the number at which your track ends in the music editor of your cart.
