@@ -1,7 +1,7 @@
 ## Defining the Tracklist
 
 Music in Pico Beats Arcade is loaded from other carts at runtime. Within the script of the Pico Beats Arcade cart you can define the disks and tracklist by editing the following snippet of code.
-
+![](https://www.dropbox.com/s/kjoippy2z73f3r6/2018-06-24_21-23-00.png?dl=0)
 ![Defining a Disk img](https://www.dropbox.com/s/kjoippy2z73f3r6/2018-06-24_21-23-00.png?dl=0)
 
 **id:** This is a number value used to order the disks in memory. This should be sequential.  
