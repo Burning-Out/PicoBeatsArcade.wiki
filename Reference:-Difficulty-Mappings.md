@@ -1,3 +1,5 @@
+The following shows how each note maps to a game key for each of the 4 available difficulties and Jukebox mode.
+
 ## Jukebox Mode
 c = z  
 c = z  
