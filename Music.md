@@ -2,7 +2,7 @@
 
 Music in Pico Beats Arcade is loaded from other carts at runtime. Within the script of the Pico Beats Arcade cart you can define the disks and tracklist by editing the following snippet of code.
 
-![Defining a Disk img](https://github.com/Burning-Out/PicoBeatsArcade/2018-06-24_21-23-00.png)
+![code_2018-06-24_21-37-34](https://user-images.githubusercontent.com/40505114/41823371-cca133e2-77f6-11e8-800e-cb882b93b6e0.png)
 
 **id:** This is a number value used to order the disks in memory. This should be sequential.  
 **name:** This is a custom name for your disk that will be displayed in the game.  
@@ -23,6 +23,8 @@ You can use any of the four available channels for your game channel. This game 
 * It is possible to create breaks in the gameplay by including empty sheets in your game channel while other channels continue to play music. This can be useful to allow the player a short period where they can recompose themselves ready for the next section.
 
 * When creating very fast songs, it is best to split a single channel across two channels. This allows you to keep one channel as the "playing" channel which will contain all the notes the game will generate, and the second channel can be used to store all the additional notes that you still want to hear but not necessarily play.
+
+![pico_beats_arcade_0](https://user-images.githubusercontent.com/40505114/41823488-9366cdce-77f8-11e8-9d69-f11998c96a50.gif)
 
 * Higher difficulties in Pico Beats Acade introduce additional buttons to the game. These are mapped to certain notes on the scale for each difficulty. Add a full range of notes in your play channel to make the gameplay more exciting. A full list of difficulty mappings can be found here <--Create this link
 ***
