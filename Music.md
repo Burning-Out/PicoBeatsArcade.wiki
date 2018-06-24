@@ -26,5 +26,5 @@ You can use any of the four available channels for your game channel. This game 
 
 ![pico_beats_arcade_0](https://user-images.githubusercontent.com/40505114/41823488-9366cdce-77f8-11e8-9d69-f11998c96a50.gif)
 
-* Higher difficulties in Pico Beats Acade introduce additional buttons to the game. These are mapped to certain notes on the scale for each difficulty. Add a full range of notes in your play channel to make the gameplay more exciting. A full list of difficulty mappings can be found here <--Create this link
+* Higher difficulties in Pico Beats Acade introduce additional buttons to the game. These are mapped to certain notes on the scale for each difficulty. Add a full range of notes in your play channel to make the gameplay more exciting. A full list of difficulty mappings can be found [here](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Reference---Difficulty-Mappings)
 ***
