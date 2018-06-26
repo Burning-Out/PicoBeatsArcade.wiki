@@ -1,5 +1,6 @@
 #### [Home](https://github.com/Burning-Out/PicoBeatsArcade/wiki)
-#### [Music](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Music)
+#### [Music Creation](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Music)  
+[Steps for Creating a Single Disk Cart](https://github.com/Burning-Out/PicoBeatsArcade/wiki/Creating-a-Single-Disk-Cart)
 #### Gameplay (todo)
 #### Graphics (todo)
 
